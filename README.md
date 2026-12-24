@@ -9,7 +9,6 @@
 - 🎓 BSc in Computer Science & Engineering, North South University (Fall 2026)
 - 💻 Currently learning **C programming**, **JavaScript**, and **web development**
 - 🎬 Short-form video editor — YouTube Shorts, Instagram Reels & TikTok
-- 🎮 Gamer at heart — eFootball & racing games
 - 🌱 Goal: build useful apps, grow as a developer, and earn with my skills
 
 ## 🛠️ Tech Stack
@@ -66,11 +65,15 @@
 ## 📫 Connect With Me
 
 - 📧 Email: shahriarrifat911@gmail.com
-- 📸 Instagram: [@_r3miii_727](https://www.instagram.com/_r3miii_727)
-- ▶️ YouTube: [@r3miii727](https://www.youtube.com/@r3miii727)
+- Instagram: [@shahriar_rifat_31](https://www.instagram.com/shahriar_rifat_31/)
+- LinkedIn: [shahriarrifat2621128](https://www.linkedin.com/in/shahriarrifat2621128/)
+- WhatsApp: [8801605674501](https://wa.me/8801605674501)
 
 <div align="center">
 
 <img src="./assets/footer.svg" alt="Code, create, repeat." width="100%"/>
 
 </div>
+
+
+
