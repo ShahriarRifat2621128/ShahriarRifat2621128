@@ -1,6 +1,8 @@
 # Learning Log
 
+
 Daily small steps. One real commit a day beats a fake green graph.
+
 
 ## 2026-12-24
 - Upgraded my GitHub profile: animated SVG header/footer, contribution snake, 3D contribution city, stats cards
@@ -8,6 +10,8 @@ Daily small steps. One real commit a day beats a fake green graph.
 - Learned: GitHub Actions can regenerate profile animations daily on a schedule
 - Dec 24, 2026: Built Pomodoro Focus (Day 1 daily app) — an elegant matte Pomodoro timer with task list and session stats — and uploaded it to GitHub with GitHub Pages enabled, using an issue, docs branch, and PR workflow to add the README: https://github.com/ShahriarRifat2621128/pomodoro-focus | Live: https://shahriarrifat2621128.github.io/pomodoro-focus/
 - Dec 24, 2026: Started daily LeetCode practice (Day 1) with Two Sum (Easy) in C — created leetcode-solutions repo with a progress table and starter template: https://github.com/ShahriarRifat2621128/leetcode-solutions
+- Built LumenTorch native Android flashlight app with OpenCode in VS Code terminal (Kotlin + Jetpack Compose): torch, strobe, SOS, screen light, QS tile
+
 
 ## Next up
 - [ ] Add screenshots to Smart Calendar / Weather / Calculator READMEs
