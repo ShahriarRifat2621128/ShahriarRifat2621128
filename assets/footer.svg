@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="90" viewBox="0 0 900 90" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff8c1a"/>
+      <stop offset="50%" stop-color="#ff3d7f"/>
+      <stop offset="100%" stop-color="#7c4dff"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#waveGrad)" opacity="0.85" d="M0,45 C150,90 300,0 450,45 C600,90 750,0 900,45 L900,90 L0,90 Z">
+    <animate attributeName="d" dur="6s" repeatCount="indefinite"
+      values="M0,45 C150,90 300,0 450,45 C600,90 750,0 900,45 L900,90 L0,90 Z;
+              M0,55 C150,10 300,85 450,40 C600,0 750,80 900,35 L900,90 L0,90 Z;
+              M0,45 C150,90 300,0 450,45 C600,90 750,0 900,45 L900,90 L0,90 Z"/>
+  </path>
+  <text x="450" y="38" text-anchor="middle" font-size="19" font-style="italic" fill="#c9d1d9">"Code, create, repeat."</text>
+</svg>

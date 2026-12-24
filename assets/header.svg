@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117">
+        <animate attributeName="stop-color" values="#0d1117;#161b33;#0d1117" dur="10s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="55%" stop-color="#1a1033">
+        <animate attributeName="stop-color" values="#1a1033;#2b1055;#1a1033" dur="10s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#0d2137">
+        <animate attributeName="stop-color" values="#0d2137;#0a2a4a;#0d2137" dur="10s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff8c1a">
+        <animate attributeName="stop-color" values="#ff8c1a;#ff3d7f;#7c4dff;#00c2ff;#ff8c1a" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#00c2ff">
+        <animate attributeName="stop-color" values="#00c2ff;#ff8c1a;#ff3d7f;#7c4dff;#00c2ff" dur="8s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <linearGradient id="bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff8c1a"/>
+      <stop offset="50%" stop-color="#ff3d7f"/>
+      <stop offset="100%" stop-color="#7c4dff"/>
+    </linearGradient>
+    <clipPath id="typeClip">
+      <rect x="255" y="168" width="390" height="34">
+        <animate attributeName="width" values="0;390;390;0;0;360;360;0;0;330;330;0;0;390;390;0" keyTimes="0;0.09;0.2;0.25;0.26;0.35;0.45;0.5;0.51;0.6;0.7;0.75;0.76;0.85;0.95;1" dur="16s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+  </defs>
+
+  <rect width="900" height="260" rx="18" fill="url(#bg)"/>
+  <rect x="1" y="1" width="898" height="258" rx="17" fill="none" stroke="#30363d" stroke-width="1.5"/>
+
+  <!-- floating particles -->
+  <g fill="#58a6ff">
+    <circle cx="90" cy="60" r="3" opacity="0.7"><animate attributeName="cy" values="60;42;60" dur="5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.7;0.2;0.7" dur="5s" repeatCount="indefinite"/></circle>
+    <circle cx="800" cy="50" r="4" fill="#ff3d7f" opacity="0.6"><animate attributeName="cy" values="50;70;50" dur="6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.6;0.15;0.6" dur="6s" repeatCount="indefinite"/></circle>
+    <circle cx="740" cy="190" r="3" fill="#7c4dff" opacity="0.7"><animate attributeName="cy" values="190;170;190" dur="4.5s" repeatCount="indefinite"/></circle>
+    <circle cx="150" cy="200" r="2.5" fill="#ff8c1a" opacity="0.8"><animate attributeName="cy" values="200;182;200" dur="5.5s" repeatCount="indefinite"/></circle>
+    <circle cx="450" cy="36" r="2.5" opacity="0.5"><animate attributeName="cy" values="36;52;36" dur="7s" repeatCount="indefinite"/></circle>
+    <circle cx="620" cy="215" r="2" fill="#00c2ff" opacity="0.6"><animate attributeName="cy" values="215;198;215" dur="6.5s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <!-- terminal dots -->
+  <circle cx="34" cy="32" r="6" fill="#ff5f57"/>
+  <circle cx="56" cy="32" r="6" fill="#febc2e"/>
+  <circle cx="78" cy="32" r="6" fill="#28c840"/>
+  <text x="450" y="38" text-anchor="middle" font-size="14" fill="#8b949e" font-family="'Fira Code', Consolas, monospace">rifat@github: ~/profile</text>
+
+  <text x="450" y="105" text-anchor="middle" font-size="52" font-weight="800" fill="url(#nameGrad)">Hi, I'm Rifat</text>
+  <text x="450" y="140" text-anchor="middle" font-size="20" fill="#c9d1d9">CSE Student @ North South University · Dhaka, Bangladesh</text>
+
+  <!-- typing line -->
+  <g font-family="'Fira Code', Consolas, monospace" font-size="19" fill="#58a6ff">
+    <text x="255" y="192">&gt;</text>
+    <g clip-path="url(#typeClip)">
+      <text x="282" y="192">
+        <animate attributeName="opacity" values="1;1;0;0;0;0;0;0;0;0;0;0;0;0;0;0" keyTimes="0;0.24;0.25;0.26;0.35;0.45;0.5;0.51;0.6;0.7;0.75;0.76;0.85;0.95;0.99;1" dur="16s" repeatCount="indefinite"/>
+        Building web apps with JavaScript
+      </text>
+      <text x="282" y="192" opacity="0">
+        <animate attributeName="opacity" values="0;0;1;1;0;0;0;0;0;0;0;0;0;0;0;0" keyTimes="0;0.25;0.26;0.49;0.5;0.51;0.6;0.7;0.75;0.76;0.85;0.95;0.99;1;1;1" dur="16s" repeatCount="indefinite"/>
+        Learning C programming
+      </text>
+      <text x="282" y="192" opacity="0">
+        <animate attributeName="opacity" values="0;0;0;0;0;1;1;0;0;0;0;0;0;0;0;0" keyTimes="0;0.25;0.35;0.45;0.5;0.51;0.74;0.75;0.76;0.85;0.95;0.99;1;1;1;1" dur="16s" repeatCount="indefinite"/>
+        Short-form video editor
+      </text>
+      <text x="282" y="192" opacity="0">
+        <animate attributeName="opacity" values="0;0;0;0;0;0;0;1;1;0" keyTimes="0;0.5;0.6;0.7;0.75;0.76;0.85;0.86;0.99;1" dur="16s" repeatCount="indefinite"/>
+        Future software engineer
+      </text>
+    </g>
+    <rect x="282" y="176" width="10" height="20" fill="#58a6ff">
+      <animate attributeName="x" values="282;645;645;282;282;615;615;282;282;590;590;282;282;645;645;282" keyTimes="0;0.09;0.2;0.25;0.26;0.35;0.45;0.5;0.51;0.6;0.7;0.75;0.76;0.85;0.95;1" dur="16s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;0;1" dur="0.9s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- animated bottom bar -->
+  <rect x="0" y="252" width="900" height="8" fill="url(#bar)">
+    <animate attributeName="opacity" values="1;0.55;1" dur="3s" repeatCount="indefinite"/>
+  </rect>
+</svg>
