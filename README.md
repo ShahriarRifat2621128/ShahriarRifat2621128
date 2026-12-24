@@ -1,14 +1,8 @@
 <div align="center">
 
-# Hi, I'm Rifat 👋
-
-### CSE Student @ North South University · Dhaka, Bangladesh 🇧🇩
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FF8C1A&center=true&vCenter=true&width=520&lines=Building+web+apps+with+JavaScript;Learning+C+programming;Short-form+video+editor;Future+software+engineer)](https://github.com/ShahriarRifat2621128)
+<img src="./assets/header.svg" alt="Hi, I'm Rifat — CSE Student @ North South University, Dhaka, Bangladesh" width="100%"/>
 
 </div>
-
----
 
 ## 🚀 About Me
 
@@ -30,9 +24,32 @@
 
 ## 📂 Featured Projects
 
-| Project | Description | Tech |
-|---|---|---|
-| 🧮 [Calculator App](https://github.com/ShahriarRifat2621128/calculator-app) | Clean Apple-style calculator with keyboard support | HTML · CSS · JavaScript |
+| Project | Description | Tech | Live |
+|---|---|---|---|
+| 📅 [Smart Calendar](https://github.com/ShahriarRifat2621128/smart-calendar) | Matte professional calendar with live clock, agenda & search | HTML · CSS · JavaScript | [▶ Open](https://shahriarrifat2621128.github.io/smart-calendar/) |
+| 🌦️ [Weather App](https://github.com/ShahriarRifat2621128/weather-app) | Live weather with animated sky for every condition | HTML · CSS · JavaScript · Open-Meteo | [▶ Open](https://shahriarrifat2621128.github.io/weather-app/) |
+| 🧮 [Calculator App](https://github.com/ShahriarRifat2621128/calculator-app) | Clean Apple-style calculator with keyboard support | HTML · CSS · JavaScript | [▶ Open](https://shahriarrifat2621128.github.io/calculator-app/) |
+| 💊 [Pharmacy Management System](https://github.com/ShahriarRifat2621128/pharmacy-management-system) | CSE115L team project — medicine inventory & billing in C | C | — |
+
+## 🏙️ Contribution City
+
+<div align="center">
+
+<img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D city of my GitHub contributions" width="100%"/>
+
+</div>
+
+## 🐍 Watch the snake eat my contributions
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShahriarRifat2621128/ShahriarRifat2621128/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ShahriarRifat2621128/ShahriarRifat2621128/output/github-contribution-grid-snake.svg"/>
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/ShahriarRifat2621128/ShahriarRifat2621128/output/github-contribution-grid-snake.svg"/>
+</picture>
+
+</div>
 
 ## 📊 GitHub Stats
 
@@ -42,6 +59,8 @@
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ShahriarRifat2621128&layout=compact&theme=tokyonight&hide_border=true)
 
+![GitHub Streak](https://streak-stats.demolab.com?user=ShahriarRifat2621128&theme=tokyonight&hide_border=true)
+
 </div>
 
 ## 📫 Connect With Me
@@ -50,10 +69,8 @@
 - 📸 Instagram: [@_r3miii_727](https://www.instagram.com/_r3miii_727)
 - ▶️ YouTube: [@r3miii727](https://www.youtube.com/@r3miii727)
 
----
-
 <div align="center">
 
-*"Code, create, repeat."* 🔥
+<img src="./assets/footer.svg" alt="Code, create, repeat." width="100%"/>
 
 </div>
