@@ -18,3 +18,6 @@ Daily small steps. One real commit a day beats a fake green graph.
 - [ ] Small UI polish pass on Weather app
 - [ ] CSE115 practice code repo with solutions I wrote myself
 - [ ] First open-source PR (docs fix)
+## 2026-12-25
+- Dec 25, 2026: Built and published Expense Tracker BD (Day 2 daily app) — track income, expenses, budget and savings goals in taka, works offline with data in localStorage. Uploaded to GitHub with Pages enabled, using an issue, docs branch, and PR workflow to add the README: https://github.com/ShahriarRifat2621128/expense-tracker-bd | Live: https://shahriarrifat2621128.github.io/expense-tracker-bd/
+
