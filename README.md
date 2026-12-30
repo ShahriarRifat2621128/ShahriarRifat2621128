@@ -25,9 +25,8 @@
 
 | Project | Description | Tech | Live |
 |---|---|---|---|
-| 📅 [Smart Calendar](https://github.com/ShahriarRifat2621128/smart-calendar) | Matte professional calendar with live clock, agenda & search | HTML · CSS · JavaScript | [▶ Open](https://shahriarrifat2621128.github.io/smart-calendar/) |
-| 🌦️ [Weather App](https://github.com/ShahriarRifat2621128/weather-app) | Live weather with animated sky for every condition | HTML · CSS · JavaScript · Open-Meteo | [▶ Open](https://shahriarrifat2621128.github.io/weather-app/) |
-| 🧮 [Calculator App](https://github.com/ShahriarRifat2621128/calculator-app) | Clean Apple-style calculator with keyboard support | HTML · CSS · JavaScript | [▶ Open](https://shahriarrifat2621128.github.io/calculator-app/) |
+| 🔳 [QR Code Studio](https://github.com/ShahriarRifat2621128/qr-code-studio) | Generate, style & scan QR codes offline in the browser | HTML · CSS · JavaScript | [▶ Open](https://shahriarrifat2621128.github.io/qr-code-studio/) |
+| ⌨️ [Keystroke](https://github.com/ShahriarRifat2621128/typing-speed-test) | Typing speed test with WPM, accuracy & live stats | HTML · CSS · JavaScript | [▶ Open](https://shahriarrifat2621128.github.io/typing-speed-test/) |
 | 💊 [Pharmacy Management System](https://github.com/ShahriarRifat2621128/pharmacy-management-system) | CSE115L team project — medicine inventory & billing in C | C | — |
 
 ## 🏙️ Contribution City
